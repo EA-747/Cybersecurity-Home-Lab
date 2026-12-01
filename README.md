@@ -32,9 +32,23 @@ The exercises are structured around realistic IT support and security scenarios,
 - Implemented access control lists (ACLs) to restrict communication between departments.
 - Verified permitted and blocked traffic through connectivity tests.
 
-## Documentation
-Detailed case studies will be added to show the objective, investigation process, commands and configurations, verification results and lessons learned for each exercise.
 
+## Documented Investigations
+
+The following case studies document practical technical investigations, including the scenario, troubleshooting methodology, commands used, findings and lessons learned.
+
+### Network Security & Troubleshooting
+
+**[Ticket #001 — Network Connectivity and Service Exposure](network-investigations/001-connectivity-and-service-exposure.md)**
+
+Investigated connectivity between Ubuntu and Kali Linux virtual machines, verified SSH access, performed Nmap service discovery and reviewed firewall configurations.
+
+**Skills demonstrated:** TCP/IP, Linux, Nmap, SSH, UFW, network troubleshooting and security fundamentals.
+
+---
+
+*Additional investigations will be added as the lab progresses.*
+  
 ## Security and Ethics
 All security testing is conducted within isolated, personally controlled lab environments. Any example data used in this repository is for educational purposes.
 
