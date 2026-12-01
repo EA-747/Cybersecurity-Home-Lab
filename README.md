@@ -1,2 +1,42 @@
-# Cybersecurity-Home-Lab
-Documented cybersecurity home lab covering Linux administration, network services, VLANs, access controls, security testing and troubleshooting.
+# Cybersecurity Home Lab
+
+## Overview
+This repository documents my hands-on cybersecurity, networking and Linux system administration practice. I built an isolated virtual lab to investigate technical problems, configure services, test security controls and develop practical troubleshooting skills.
+
+The exercises are structured around realistic IT support and security scenarios, with an emphasis on understanding why configurations work, how issues occur and how to verify solutions.
+
+## Lab Environment
+- Host: Windows PC
+- Virtualisation: Oracle VirtualBox
+- Systems: Ubuntu Linux and Kali Linux
+- Networking: Isolated 10.10.10.0/24 lab network
+- Additional tools: Cisco Packet Tracer, Nmap, SSH, tcpdump and Linux command-line utilities
+
+## Practical Work Completed
+
+### Linux System Administration
+- Configured users, groups and file permissions.
+- Configured and tested SSH access.
+- Implemented firewall rules using UFW.
+- Practised server and service troubleshooting.
+
+### Network Configuration and Security
+- Configured DNS using BIND and DHCP address allocation.
+- Tested network connectivity and service availability.
+- Used Nmap to identify exposed services in an authorised lab environment.
+- Investigated network traffic and connectivity issues.
+
+### VLANs, Routing and Access Controls
+- Built separate IT, HR and Finance VLANs in Cisco Packet Tracer.
+- Configured inter-VLAN routing using router subinterfaces.
+- Implemented access control lists (ACLs) to restrict communication between departments.
+- Verified permitted and blocked traffic through connectivity tests.
+
+## Documentation
+Detailed case studies will be added to show the objective, investigation process, commands and configurations, verification results and lessons learned for each exercise.
+
+## Security and Ethics
+All security testing is conducted within isolated, personally controlled lab environments. Any example data used in this repository is for educational purposes.
+
+## About Me
+I have completed a Bachelor of Information Technology at the University of Technology Sydney, with a focus on cybersecurity and networking. I use practical projects and home labs to develop skills in network security, systems administration, troubleshooting and security engineering.
