@@ -56,6 +56,17 @@ Investigated and resolved connectivity issues involving an incorrect default gat
 
 **Skills demonstrated:** Cisco Packet Tracer, VLANs, routing, switching, ACLs, network troubleshooting and security controls.
 
+
+### Security Monitoring & Automation
+
+**[Project #003 — Splunk Security Monitoring & Automated Reporting](security-monitoring/003-splunk-security-automation.md)**
+
+Developed a security reporting workflow using Splunk Cloud, HEC, SPL, Make.com and Google Docs.
+
+Explored authentication-event analysis, automated reporting and SIEM integration.
+
+**Skills demonstrated:** Splunk, SIEM fundamentals, log analysis, SPL, APIs and security automation.
+
 ---
 
 *Additional investigations will be added as the lab progresses.*
