@@ -45,6 +45,17 @@ Investigated connectivity between Ubuntu and Kali Linux virtual machines, verifi
 
 **Skills demonstrated:** TCP/IP, Linux, Nmap, SSH, UFW, network troubleshooting and security fundamentals.
 
+
+### VLAN Segmentation & Network Security
+
+**[Ticket #002 — VLAN Segmentation & Access Control](network-investigations/002-vlan-segmentation-acls.md)**
+
+Designed a simulated company network using three departmental VLANs, inter-VLAN routing and extended ACLs.
+
+Investigated and resolved connectivity issues involving an incorrect default gateway and missing VLAN trunk configuration.
+
+**Skills demonstrated:** Cisco Packet Tracer, VLANs, routing, switching, ACLs, network troubleshooting and security controls.
+
 ---
 
 *Additional investigations will be added as the lab progresses.*
