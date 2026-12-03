@@ -18,7 +18,7 @@ A Linux server has been deployed on an isolated company test network. Before all
 
 Both machines were connected to an isolated VirtualBox internal network on the 10.10.10.0/24 subnet.
 
-These addresses reflect the initial static configuration. The lab was later updated to use DHCP.
+These addresses reflect the initial static configuration. The lab was later configured with a DHCP address pool of 10.10.10.100–10.10.10.150 using dnsmasq. The available screenshots confirm that dnsmasq was running and network connectivity was restored, but do not verify successful DHCP lease assignment.
 
 ## 3. Investigation
 
