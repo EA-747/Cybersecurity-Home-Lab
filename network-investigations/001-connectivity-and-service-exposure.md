@@ -133,3 +133,9 @@ The investigation also demonstrated the value of using multiple diagnostic tools
 - Investigate DNS and DHCP service configurations.
 - Add sanitised screenshots of network tests and firewall rules.
 - Document additional troubleshooting scenarios and their resolutions.
+
+
+## Lab Files
+
+[Download the Cisco Packet Tracer lab (.pkt)](../packet-tracer/working-baseline.pkt)
+
