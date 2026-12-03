@@ -146,3 +146,7 @@ The project strengthened my understanding of network segmentation, secure infras
 - Expand the environment with additional departments and security requirements.
 - Test more granular policies that restrict specific services rather than entire departmental networks.
   
+
+## Lab Files
+
+[Download the Cisco Packet Tracer lab (.pkt)](../packet-tracer/working-baseline.pkt)
