@@ -148,5 +148,4 @@ The project strengthened my understanding of network segmentation, secure infras
   
 
 ## Lab Files
-https://github.com/EA-747/Cybersecurity-Home-Lab/blob/74c87fb104eff53779b533b0459ca9981bcead1f/evidence/CyberLab-Working-Baseline.pkt 
 [Download the Cisco Packet Tracer lab (.pkt)](https://github.com/EA-747/Cybersecurity-Home-Lab/blob/74c87fb104eff53779b533b0459ca9981bcead1f/evidence/CyberLab-Working-Baseline.pkt)
