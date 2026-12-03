@@ -102,7 +102,32 @@ A successful ping confirms reachability, but does not prove that a system is sec
 
 The investigation also demonstrated the value of using multiple diagnostic tools to understand system behaviour before making configuration changes.
 
-## 7. Next Steps
+
+## 7. Investigation Evidence
+
+### Evidence 1 — Restored Network Connectivity
+
+![Kali Linux showing internal IP and successful ping results](../evidence/kali-connectivity-restored.webp)
+
+**Observation:** Kali Linux was configured with the internal IP address `10.10.10.20/24` and successfully communicated with Ubuntu at `10.10.10.10`.
+
+**Verification:** Four ICMP echo requests were sent and four replies were received, resulting in 0% packet loss.
+
+**Conclusion:** IP connectivity between the two virtual machines was restored and verified.
+
+### Evidence 2 — DHCP/DNS Service Recovery
+
+![Ubuntu showing active dnsmasq service](../evidence/ubuntu-dnsmasq-running.webp)
+
+**Observation:** Ubuntu's `dnsmasq` service initially failed to start because it could not bind to `10.10.10.10`. After confirming that the internal interface had the correct address, restarting the service succeeded.
+
+**Verification:** `systemctl status dnsmasq` reported `active (running)` and displayed the configured DHCP pool of `10.10.10.100–150`.
+
+**Conclusion:** The service was restored. A startup timing issue is suspected but has not been conclusively established. Kali's `10.10.10.20` address is outside the DHCP pool, so this evidence does not demonstrate a successful DHCP lease assignment.
+
+---
+  
+## 8. Next Steps
 
 - Document firewall hardening and permitted traffic.
 - Investigate DNS and DHCP service configurations.
