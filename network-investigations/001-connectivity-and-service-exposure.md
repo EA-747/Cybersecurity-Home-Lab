@@ -135,7 +135,3 @@ The investigation also demonstrated the value of using multiple diagnostic tools
 - Document additional troubleshooting scenarios and their resolutions.
 
 
-## Lab Files
-
-[Download the Cisco Packet Tracer lab (.pkt)](../packet-tracer/working-baseline.pkt)
-
